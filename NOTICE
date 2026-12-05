@@ -1,0 +1,27 @@
+
+ide-core
+Copyright (c) 2026 Aaditya945
+
+Project Notice
+
+1. Ownership
+
+ide-core is developed and maintained by Aaditya945.
+
+The project source code is governed by the ide-core Community Source License (ICCL) v1.0. Please read the LICENSE file before using, modifying, or distributing this project.
+
+2. Third-Party Components
+
+ide-core uses third-party libraries, tools, and language-server implementations.
+
+These components remain subject to their respective licenses, copyrights, and notices. Their inclusion in ide-core does not transfer ownership of those components to this project.
+
+Users and distributors are responsible for reviewing and complying with the applicable third-party licenses.
+
+3. Trademarks
+
+The name "ide-core" and associated project branding are not granted for unrestricted trademark use by this notice.
+
+4. No Warranty
+
+This project is provided under the terms of its LICENSE file and without warranties to the maximum extent permitted by applicable law.
